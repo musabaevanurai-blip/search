@@ -1,0 +1,128 @@
+/* header{
+    display: grid;
+    grid-template-columns: 70% 30%;
+}
+
+#search{
+    width: auto;
+    height: 40px;
+    background-color: aliceblue;
+    border: 1px solid black;
+}
+
+.btn{
+    width: 50%;
+    height: 40px;
+    background-color: black;
+    color: white;
+} */
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    transition: 0.3s;
+}
+
+/* DARK MODE */
+body.dark{
+    background: #121212;
+    color: white;
+}
+
+.header{
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    justify-content: center;
+    background: white;
+    position: sticky;
+    top: 0;
+    transition: 0.3s;
+}
+
+body.dark .header{
+    background: #1e1e1e;
+}
+
+#text{
+    width: 60%;
+    height: 40px;
+    padding: 0 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+body.dark #text{
+    background: #2a2a2a;
+    color: white;
+    border: 1px solid #444;
+}
+
+.btn{
+    height: 40px;
+    padding: 0 20px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+body.dark .btn{
+    background: white;
+    color: black;
+}
+
+.theme-btn{
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #ddd;
+}
+
+body.dark .theme-btn{
+    background: #333;
+    color: white;
+}
+
+.photo_block{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+    padding: 15px;
+}
+
+.photo{
+    width: 100%;
+    /* height: 260px; */
+    object-fit: cover;
+    border-radius: 12px;
+    animation: fadeIn 0.3s ease;
+    aspect-ratio: 1/1;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* адаптив */
+@media (max-width: 600px){
+    .header{
+        flex-direction: column;
+    }
+
+    #text{
+        width: 100%;
+    }
+}
